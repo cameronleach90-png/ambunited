@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMB United LLC | Online Booking</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+    color:#222;
+}
+header{
+    background:#111;
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+header h1{
+    margin:0;
+    font-size:42px;
+}
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:30px 20px;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-bottom:40px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.card h3{
+    margin-top:0;
+}
+.booking-form{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+input, select, textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:20px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    box-sizing:border-box;
+}
+button{
+    background:#111;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover{
+    opacity:0.9;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:white;
+    margin-top:40px;
+}
+.socials{
+    margin-top:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>AMB UNITED LLC</h1>
+    <p>Commercial Floor Cleaning & Scrubbing Services</p>
+</header>
+
+<div class="container">
+
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Floor Scrubbing</h3>
+            <p>Professional machine scrubbing for commercial floors.</p>
+        </div>
+
+        <div class="card">
+            <h3>Strip & Wax</h3>
+            <p>Restore shine and protect your flooring investment.</p>
+        </div>
+
+        <div class="card">
+            <h3>Office Cleaning</h3>
+            <p>Routine commercial cleaning services for businesses.</p>
+        </div>
+    </div>
+
+    <div class="booking-form">
+        <h2>Book a Service</h2>
+
+        <form action="mailto:ambunitedllc@example.com" method="POST" enctype="text/plain">
+            <label>Full Name</label>
+            <input type="text" name="name" required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email" required>
+
+            <label>Select Service</label>
+            <select name="service">
+                <option>Floor Scrubbing</option>
+                <option>Strip & Wax</option>
+                <option>Office Cleaning</option>
+            </select>
+
+            <label>Preferred Date</label>
+            <input type="date" name="date">
+
+            <label>Additional Details</label>
+            <textarea rows="5" name="details"></textarea>
+
+            <button type="submit">Submit Booking Request</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <h3>Contact AMB United LLC</h3>
+    <p>Call or Text: 443-760-1553</p>
+    <div class="socials">
+        Instagram: @ambitious_vibes_cam <br>
+        Business Page: @ambitiousmbu
+    </div>
+</footer>
+
+</body>
+</html>
